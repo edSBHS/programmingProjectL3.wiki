@@ -1,1 +1,1 @@
-Welcome to the programmingProjectL3 wiki!
+my game will be a take on the arcade game Space invaders. where a player 'ship' is controlled by the player using the left and right arrow keys. while enemys move side to side across the screen slowly getting closer the player. the player will have to shoot bullets using the space bar to 'kill' the enemys. if the enemys reach the ship game is over, if the player kills all the ships before the enemys reachthe ship then they completed the level.
