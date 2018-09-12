@@ -1,0 +1,1 @@
+the enemy will be created as an class with an array. i waill load image assest at the end, just get the block moving correctly, and collision working
