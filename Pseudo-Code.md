@@ -115,4 +115,12 @@ fill =  colour
 rect = x,y,w,h
 
 draw img(x,y,src,w,h)
-image = 
+image = src,x,y,w,h
+
+draw all
+colorRect 0,0,canvaswidth,canvasheight,black
+text showing score
+text showing difficulty
+imgs showing lives
+
+# Main HTML page
