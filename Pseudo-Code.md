@@ -51,4 +51,35 @@ new enemy(src,sx,sy,sw,sh,x,y,w,h,xs,delay)
 
 push enemy into array
 
-Bullet# 
+# Bullet
+bullet class construct
+xpos,ypos,width, height, colour,xSpeed,
+
+draw bullet
+fill = colour
+rect = x,y,w,h
+
+bullet move
+y-=ySpeed
+
+outof screen
+return y less than 0 or y is greater than canvas height
+
+has hit enemy
+return x+w > ex & ex < y+w
+&
+y < ey & y < ey + eh
+
+collision
+for each enemy
+if hit{
+delete that enemy
+score + 1;
+}
+clear array using filter
+
+draw bullet
+variables, w,h,x,y,ys, colour
+
+new bullet(x,y,w,h,colour,speed)
+push into bullet array
