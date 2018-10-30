@@ -124,3 +124,96 @@ text showing difficulty
 imgs showing lives
 
 # Main HTML page
+//basic set up
+game canvas width of 500, height of 500
+//link other pages
+<script src="###.js">
+
+window onload
+ canvascontext = canvas context 2d
+canvas = id 'gamecanvas'
+event key up
+event key down
+interval for main loop of 1000,50
+
+//js now
+prompt asking player a username
+prompt asking what level
+case check level answer
+if "easy" level == easy
+if "hard level == hard
+while answer is empty or incorrect
+reask
+
+load images
+ship = image
+ship src = "location.png"
+
+public variable set up
+player vars
+empty arrays
+enemy variable
+score, lives
+
+## main loop
+//run all funcitons that need to be run all the time
+drawAll
+collisioncode
+score
+if enemies length > 0
+for each enemy draw and move
+if touching a wall 
+drop down function activated
+if collided,
+ delete and clear array
+
+if bullet length > 0
+for each bullet draw and move
+
+if out of bounds or hit enemy
+delete bullet and clear array
+
+same for enemy bullet as player bullet
+
+if game won or lost
+end all funcitons running
+display text with score, if they won or lost
+
+set up 
+draw enemy bullet
+for enemy total < i
+draw enemys
+for i < 2 
+enemy sprites[i] array 
+enemy sprites i 0 = 50 *i
+enemy sprites i 1 = 0
+
+load image 
+imgs {}
+player = image
+player srcs = "location.png"
+return imgs
+
+player score
+if score increase is true
+score +1
+score increase is false
+
+restart button
+only be able to click if game lost or won
+lives is 3
+delete remaining enemys in the array and redraw them
+lost and won now false
+score = 0 
+retart is true
+setting up is true
+
+game end
+if lives < 0 
+lost is true
+else if score = enemy total
+won is true
+
+html
+button for restart
+
