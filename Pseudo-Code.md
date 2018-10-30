@@ -83,3 +83,25 @@ variables, w,h,x,y,ys, colour
 
 new bullet(x,y,w,h,colour,speed)
 push into bullet array
+
+
+# enemy Bullet
+class enemybullet contruct
+xpos,ypos,width, height, colour,xSpeed,
+
+draw
+same as bullet
+
+bullet move same as bullet
+
+out of screen
+ if y > canvas height
+
+draw enemy bullet
+variables w,h,x,y, speed, bullet total // randomize the x, speed and bullet total
+
+for loop i < total
+new enemyBullet(x,y,w,h,colour,speed)
+push into array
+
+# draw setup
