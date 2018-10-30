@@ -105,3 +105,14 @@ new enemyBullet(x,y,w,h,colour,speed)
 push into array
 
 # draw setup
+text(x,y,colour,size,text)
+font = size font
+fill = colour
+text = text, x,y
+
+colorRext(x,y,w,h,colour)
+fill =  colour
+rect = x,y,w,h
+
+draw img(x,y,src,w,h)
+image = 
